@@ -16,7 +16,7 @@
 
 ## About Me
 
-Winner of the Google "Build with AI" Hackathon and 1st place at HackLondon MLH. Completed a backend internship at OoNt (Feb–May 2026). Currently an Agentic AI Automation Engineer at Omnicodes and Assistosphere, building production AI systems. Founder of ALPHABETA. CS student at the University of Greenwich (Class of 2028).
+Winner of the Google "Build with AI" Hackathon. Completed a backend internship at OoNt (Feb–May 2026). Currently an Agentic AI Automation Engineer at Omnicodes and Assistosphere, building production AI systems. Founder of ALPHABETA. CS student at the University of Greenwich (Class of 2028).
 
 ---
 
